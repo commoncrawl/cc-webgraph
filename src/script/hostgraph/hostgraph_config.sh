@@ -100,61 +100,61 @@ EXECUTOR_CONFIG=${EXECUTOR_CONFIG:-"r5.xlarge"}
 
 
 case "$EXECUTOR_CONFIG" in
-    c[5678]*.xlarge )
+    c[56789]*.xlarge )
         EXECUTOR_CORES=3
         EXECUTOR_CORES_STEP2=2
         EXECUTOR_MEM=5g
         NODEMANAGER_MEM_MB=$((6*1024))
         ;;
-    c[5678]*.2xlarge )
+    c[56789]*.2xlarge )
         EXECUTOR_CORES=6
         EXECUTOR_CORES_STEP2=4
         EXECUTOR_MEM=10g
         NODEMANAGER_MEM_MB=$((11*1024))
         ;;
-    c[5678]*.4xlarge )
+    c[56789]*.4xlarge )
         EXECUTOR_CORES=12
         EXECUTOR_CORES_STEP2=8
         EXECUTOR_MEM=22g
         NODEMANAGER_MEM_MB=$((24*1024))
         ;;
-    r[5678]*.xlarge )
+    r[56789]*.xlarge )
         EXECUTOR_CORES=4
         EXECUTOR_CORES_STEP2=3
         EXECUTOR_MEM=23g
         NODEMANAGER_MEM_MB=$((24*1024))
         ;;
-    r[5678]*.2xlarge )
+    r[56789]*.2xlarge )
         EXECUTOR_CORES=7
         EXECUTOR_CORES_STEP2=5
         EXECUTOR_MEM=46g
         NODEMANAGER_MEM_MB=$((48*1024))
         ;;
-    r[5678]*.4xlarge )
+    r[56789]*.4xlarge )
         EXECUTOR_CORES=15
         EXECUTOR_CORES_STEP2=10
         EXECUTOR_MEM=94g
         NODEMANAGER_MEM_MB=$((96*1024))
         ;;
-    r[5678]*.8xlarge )
+    r[56789]*.8xlarge )
         EXECUTOR_CORES=30
         EXECUTOR_CORES_STEP2=20
         EXECUTOR_MEM=190g
         NODEMANAGER_MEM_MB=$((192*1024))
         ;;
-    m[5678]*.2xlarge )
+    m[56789]*.2xlarge )
         EXECUTOR_CORES=8
         EXECUTOR_CORES_STEP2=6
         EXECUTOR_MEM=23g
         NODEMANAGER_MEM_MB=$((24*1024))
         ;;
-    m[5678]*.4xlarge )
+    m[56789]*.4xlarge )
         EXECUTOR_CORES=16
         EXECUTOR_CORES_STEP2=12
         EXECUTOR_MEM=46g
         NODEMANAGER_MEM_MB=$((48*1024))
         ;;
-    m[5678]*.8xlarge )
+    m[56789]*.8xlarge )
         EXECUTOR_CORES=32
         EXECUTOR_CORES_STEP2=24
         EXECUTOR_MEM=94g
